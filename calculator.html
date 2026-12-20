@@ -1,0 +1,153 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Calculator</title>
+
+    <style>
+
+        .calculator {
+           
+            background-color: antiquewhite;
+            height: 850px;
+            padding: 30px;
+            width: 800px;
+            text-align: center;
+            margin: 20px auto;
+            font-size: 30px;
+            border-radius: 15px;
+            color: aqua;
+            font-size: 50px;
+        
+            border: 2px solid rgb(206, 42, 42);
+            box-shadow: 15px 15px 15px rgb(35, 33, 13);
+          
+
+            background-image: linear-gradient(rgba(25, 25, 25, 0.75)), url(images/calculator.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            
+           
+        }
+
+        .inputs input {
+            width: 300px;
+            height: 55px;
+            border: 2px solid rgb(212, 51, 51);
+            border-radius: 10px;
+            background-color: aquamarine;
+            margin-top: 20px;
+            padding: 10px;
+            font-size: 18px;
+        }
+
+        .buttons button,
+        .number-buttons button {
+            width: 80px;
+            height: 60px;
+            padding: 10px;
+            font-size: 20px;
+            border-radius: 10px;
+            background-color: aquamarine;
+            border: 2px solid black;
+            margin: 8px auto;
+            cursor: pointer;
+            margin-top: 40px;
+            margin-left: 15px;
+        }
+
+        .result button {
+            padding: 5px;
+            margin-top: 30px;
+            font-size: 40px;
+            background-color: aquamarine;
+        }
+
+        .error-text {
+            color: red;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="calculator">
+    
+
+    <h2>Smart Calculator</h2>
+
+    <!-- Input Fields -->
+
+    <div class="inputs">
+
+        <input type="number" id="num1"
+        placeholder="Enter the first number">
+
+        <input type="number" id="num2"
+        placeholder="Enter the second number">
+
+        
+    
+
+    </div>
+
+    <!-- Number Buttons -->
+
+   <div class="number-buttons">
+
+    <button type="button" data-number="0">0</button>
+    <button type="button" data-number="1">1</button>
+    <button type="button" data-number="2">2</button>
+    <button type="button" data-number="3">3</button>
+
+    <br>
+
+    <button type="button" data-number="4">4</button>
+    <button type="button" data-number="5">5</button>
+    <button type="button" data-number="6">6</button>
+    <button type="button" data-number="7">7</button>
+
+    <br>
+
+    <button type="button" data-number="8">8</button>
+    <button type="button" data-number="9">9</button>
+
+       <!-- data-operator is used to bind the data with pertiular operator -->
+
+        <button type="button" data-operator="+">+</button>
+        <button type="button" data-operator="-">-</button>
+
+        <br>
+
+        <button type="button" data-operator="*">*</button>
+        <button type="button" data-operator="/">/</button>
+
+        <button type="button" id="clear-btn">Clear</button>
+
+    </div>
+
+    <!-- Result Display -->
+
+    <div class="result">
+
+       <button id="result-display" >  <strong>Result:—</strong>
+</button>
+    </div>
+
+   
+</div>
+
+<!-- JavaScript File -->
+
+<script src="./calculator.js"></script>
+
+</body>
+</html>
+```
